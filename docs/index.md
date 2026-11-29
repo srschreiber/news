@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-11-28. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-11-29. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>parse</strong></summary>
+<summary>📖 Word of the day &middot; <strong>extraneous</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">parse <span class="wotd-pos">verb</span></div>
-<div class="wotd-def">To parse or parse through something is to study it by looking closely at its parts, or in other words to analyze it critically. In grammar and linguistics, parse means &quot;to divide (a sentence) into grammatical parts and identify the parts and their relations to each other.&quot;</div>
-<div class="wotd-ex">The lawyer meticulously parsed the wording of the final contract to be sure that her client would get all that he was asking for.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/parse-2026-11-28" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">extraneous <span class="wotd-pos">adjective</span></div>
+<div class="wotd-def">Something described as extraneous does not form a necessary part of something else, and may also therefore be considered irrelevant or unimportant (as in “extraneous details”).</div>
+<div class="wotd-ex">The woman who reported the robbery kept bringing up extraneous facts, such as what she’d had for lunch.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/extraneous-2026-11-29" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2016</div>
-<div class="fact-text">LaMia Flight 2933 crashed near Medellín, Colombia, killing 71 people, many of whom were players from Chapecoense Football Club. <a class="fact-src" href="https://en.wikipedia.org/wiki/LaMia_Flight_2933" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2012</div>
+<div class="fact-text">In resolution 67/19, the United Nations General Assembly voted to accord the status of a non-member observer state to Palestine. <a class="fact-src" href="https://en.wikipedia.org/wiki/United_Nations_General_Assembly_resolution_67%2F19" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
