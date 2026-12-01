@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-11-30. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-01. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>googol</strong></summary>
+<summary>📖 Word of the day &middot; <strong>cerebral</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">googol <span class="wotd-pos">noun</span></div>
-<div class="wotd-def">Googol refers to the figure 1 followed by 100 zeros equal to 10 100 .</div>
-<div class="wotd-ex">In January 1997, astronomers Fred Adams and Gregory Laughlin predicted that the universe would end in a number of years equal to approximately one googol .</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/googol-2026-11-30" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">cerebral <span class="wotd-pos">adjective</span></div>
+<div class="wotd-def">Cerebral describes things that are related to the mind rather than to feelings, or in other words things that are intellectual rather than emotional in nature. Cerebral can also mean &quot;of or relating to the brain or the mind.&quot;</div>
+<div class="wotd-ex">The movie is a cerebral thriller with intricate plot turns that reward the viewer&#x27;s careful attention.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/cerebral-2026-12-01" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2021</div>
-<div class="fact-text">Barbados became a republic, with Sandra Mason (pictured) taking office as the inaugural President of Barbados. <a class="fact-src" href="https://en.wikipedia.org/wiki/Republicanism_in_Barbados" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2019</div>
+<div class="fact-text">Vivianne Miedema scored six goals and had four assists for Arsenal W.F.C. in their 11–1 victory over Bristol City W.F.C., which broke the record for the most goals scored in a FA Women&#x27;s Super League match. <a class="fact-src" href="https://en.wikipedia.org/wiki/Vivianne_Miedema" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>

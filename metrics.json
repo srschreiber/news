@@ -1,5 +1,62 @@
 [
   {
+    "timestamp": "2026-12-01T07:59:04.396716+00:00",
+    "mode": "daily",
+    "calls": 0,
+    "web_searches": 30,
+    "tokens_by_model": {},
+    "estimated_cost_usd": 0.0,
+    "by_topic": {
+      "(discovery)": {
+        "calls": 0,
+        "web_searches": 15,
+        "tokens_by_model": {},
+        "estimated_cost_usd": 0.0
+      },
+      "(fallback)": {
+        "calls": 0,
+        "web_searches": 15,
+        "tokens_by_model": {},
+        "estimated_cost_usd": 0.0
+      }
+    },
+    "by_feed": {
+      "Google News \u2014 markets": 88,
+      "Google News \u2014 Anthropic": 69,
+      "arXiv \u2014 Artificial Intelligence": 60,
+      "Phys.org": 30,
+      "Wired": 24,
+      "Google News \u2014 World": 22,
+      "Engadget": 20,
+      "Hacker News (front page)": 19,
+      "Google News \u2014 OpenAI GPT": 16,
+      "Space.com": 11,
+      "The Register": 10,
+      "Ars Technica": 9,
+      "Google News \u2014 AI models": 8,
+      "TechCrunch": 8,
+      "The Hacker News": 6,
+      "Google News \u2014 cybersecurity": 6,
+      "The Verge": 6,
+      "Mongabay": 5,
+      "BleepingComputer": 4,
+      "SecurityWeek": 4,
+      "ScienceDaily \u2014 Health": 4,
+      "STAT News": 3,
+      "Google News \u2014 space": 3,
+      "Google News \u2014 phishing campaigns": 2,
+      "ScienceDaily": 2,
+      "The Record": 2,
+      "The Guardian \u2014 Climate Crisis": 1,
+      "Inside Climate News": 1,
+      "ScienceDaily \u2014 Nutrition": 1,
+      "MIT \u2014 Artificial Intelligence": 1,
+      "Google Research Blog": 1,
+      "Yale Environment 360": 1,
+      "Schneier on Security": 1
+    }
+  },
+  {
     "timestamp": "2026-11-30T17:35:06.399982+00:00",
     "mode": "daily",
     "calls": 0,
