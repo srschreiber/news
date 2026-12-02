@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-01. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-02. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>cerebral</strong></summary>
+<summary>📖 Word of the day &middot; <strong>irrupt</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">cerebral <span class="wotd-pos">adjective</span></div>
-<div class="wotd-def">Cerebral describes things that are related to the mind rather than to feelings, or in other words things that are intellectual rather than emotional in nature. Cerebral can also mean &quot;of or relating to the brain or the mind.&quot;</div>
-<div class="wotd-ex">The movie is a cerebral thriller with intricate plot turns that reward the viewer&#x27;s careful attention.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/cerebral-2026-12-01" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">irrupt <span class="wotd-pos">verb</span></div>
+<div class="wotd-def">To irrupt is to rush in forcibly or violently. Irrupt can also be used as a synonym of erupt , and when used of a natural population (as of birds or insects), “to undergo a sudden upsurge in numbers especially when natural ecological balances and checks are disturbed.”</div>
+<div class="wotd-ex">The air resounds with a loud boom whenever the sea irrupts into the cavern at high tide.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/irrupt-2026-12-02" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2019</div>
-<div class="fact-text">Vivianne Miedema scored six goals and had four assists for Arsenal W.F.C. in their 11–1 victory over Bristol City W.F.C., which broke the record for the most goals scored in a FA Women&#x27;s Super League match. <a class="fact-src" href="https://en.wikipedia.org/wiki/Vivianne_Miedema" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2016</div>
+<div class="fact-text">A fire broke out at an illegally converted warehouse in Oakland, California, killing 36 people. <a class="fact-src" href="https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
