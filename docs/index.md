@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-02. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-03. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>irrupt</strong></summary>
+<summary>📖 Word of the day &middot; <strong>maelstrom</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">irrupt <span class="wotd-pos">verb</span></div>
-<div class="wotd-def">To irrupt is to rush in forcibly or violently. Irrupt can also be used as a synonym of erupt , and when used of a natural population (as of birds or insects), “to undergo a sudden upsurge in numbers especially when natural ecological balances and checks are disturbed.”</div>
-<div class="wotd-ex">The air resounds with a loud boom whenever the sea irrupts into the cavern at high tide.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/irrupt-2026-12-02" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">maelstrom <span class="wotd-pos">noun</span></div>
+<div class="wotd-def">A maelstrom is a powerful often violent whirlpool that sucks in objects within a given radius. Maelstrom is also often used figuratively to refer to a situation resembling the turbulence of a maelstrom, as when there are a lot of confused activities, emotions, etc.</div>
+<div class="wotd-ex">He was caught in a maelstrom of emotions after the news he received over the phone.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/maelstrom-2026-12-03" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2016</div>
-<div class="fact-text">A fire broke out at an illegally converted warehouse in Oakland, California, killing 36 people. <a class="fact-src" href="https://en.wikipedia.org/wiki/Ghost_Ship_warehouse_fire" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2024</div>
+<div class="fact-text">South Korean President Yoon Suk Yeol (pictured) declares martial law. <a class="fact-src" href="https://en.wikipedia.org/wiki/Yoon_Suk_Yeol" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
