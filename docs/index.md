@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-03. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-04. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>maelstrom</strong></summary>
+<summary>📖 Word of the day &middot; <strong>erstwhile</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">maelstrom <span class="wotd-pos">noun</span></div>
-<div class="wotd-def">A maelstrom is a powerful often violent whirlpool that sucks in objects within a given radius. Maelstrom is also often used figuratively to refer to a situation resembling the turbulence of a maelstrom, as when there are a lot of confused activities, emotions, etc.</div>
-<div class="wotd-ex">He was caught in a maelstrom of emotions after the news he received over the phone.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/maelstrom-2026-12-03" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">erstwhile <span class="wotd-pos">adjective</span></div>
+<div class="wotd-def">Erstwhile is a formal adjective, always used before a noun, meaning &quot;previous&quot; or &quot;former.&quot;</div>
+<div class="wotd-ex">While sad to have left his erstwhile colleagues and a job he enjoyed, Ross felt energized by the fresh opportunities afforded by a new career.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/erstwhile-2026-12-04" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2024</div>
-<div class="fact-text">South Korean President Yoon Suk Yeol (pictured) declares martial law. <a class="fact-src" href="https://en.wikipedia.org/wiki/Yoon_Suk_Yeol" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2017</div>
+<div class="fact-text">&quot;Il Canto degli Italiani&quot;, a patriotic song written by Goffredo Mameli and set to music by Michele Novaro in 1847, officially became the national anthem of Italy. <a class="fact-src" href="https://en.wikipedia.org/wiki/Canto_degli_italiani" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
