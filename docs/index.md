@@ -1,5 +1,5 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-04. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-05. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2017</div>
-<div class="fact-text">&quot;Il Canto degli Italiani&quot;, a patriotic song written by Goffredo Mameli and set to music by Michele Novaro in 1847, officially became the national anthem of Italy. <a class="fact-src" href="https://en.wikipedia.org/wiki/Canto_degli_italiani" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2013</div>
+<div class="fact-text">Militants attacked a Defense Ministry compound in Sanaa, Yemen, killing at least 56 people and injuring 200 others. <a class="fact-src" href="https://en.wikipedia.org/wiki/2013_Yemeni_Ministry_of_Defense_attack" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
