@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-05. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-06. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>erstwhile</strong></summary>
+<summary>📖 Word of the day &middot; <strong>aficionado</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">erstwhile <span class="wotd-pos">adjective</span></div>
-<div class="wotd-def">Erstwhile is a formal adjective, always used before a noun, meaning &quot;previous&quot; or &quot;former.&quot;</div>
-<div class="wotd-ex">While sad to have left his erstwhile colleagues and a job he enjoyed, Ross felt energized by the fresh opportunities afforded by a new career.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/erstwhile-2026-12-04" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">aficionado <span class="wotd-pos">noun</span></div>
+<div class="wotd-def">Aficionado refers to someone who is a knowledgeable and devoted fan, who both likes and knows a lot about a given interest or subject.</div>
+<div class="wotd-ex">Mickey’s brother, a jazz aficionado , was a regular at the downtown clubs and often bought new records on the day they were released.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/aficionado-2026-12-06" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2013</div>
-<div class="fact-text">Militants attacked a Defense Ministry compound in Sanaa, Yemen, killing at least 56 people and injuring 200 others. <a class="fact-src" href="https://en.wikipedia.org/wiki/2013_Yemeni_Ministry_of_Defense_attack" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2017</div>
+<div class="fact-text">Under President Donald Trump, the United States government officially recognized Jerusalem as the capital of Israel. <a class="fact-src" href="https://en.wikipedia.org/wiki/Donald_Trump" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
