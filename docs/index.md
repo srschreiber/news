@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-06. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-07. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>aficionado</strong></summary>
+<summary>📖 Word of the day &middot; <strong>debonair</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">aficionado <span class="wotd-pos">noun</span></div>
-<div class="wotd-def">Aficionado refers to someone who is a knowledgeable and devoted fan, who both likes and knows a lot about a given interest or subject.</div>
-<div class="wotd-ex">Mickey’s brother, a jazz aficionado , was a regular at the downtown clubs and often bought new records on the day they were released.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/aficionado-2026-12-06" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">debonair <span class="wotd-pos">adjective</span></div>
+<div class="wotd-def">Debonair describes someone who may, by definition, also be called fashionable, attractive, and confident.</div>
+<div class="wotd-ex">Now a professional dancer himself, Raul remembers idolizing Gene Kelly, Gregory Hines, and other debonair performers as a child.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/debonair-2026-12-07" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2017</div>
-<div class="fact-text">Under President Donald Trump, the United States government officially recognized Jerusalem as the capital of Israel. <a class="fact-src" href="https://en.wikipedia.org/wiki/Donald_Trump" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2015</div>
+<div class="fact-text">The JAXA space probe Akatsuki  entered into orbit around Venus to study the planet&#x27;s atmosphere, five years after its first attempt failed. <a class="fact-src" href="https://en.wikipedia.org/wiki/JAXA" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
