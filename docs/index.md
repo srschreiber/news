@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-07. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-08. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>debonair</strong></summary>
+<summary>📖 Word of the day &middot; <strong>vis-à-vis</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">debonair <span class="wotd-pos">adjective</span></div>
-<div class="wotd-def">Debonair describes someone who may, by definition, also be called fashionable, attractive, and confident.</div>
-<div class="wotd-ex">Now a professional dancer himself, Raul remembers idolizing Gene Kelly, Gregory Hines, and other debonair performers as a child.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/debonair-2026-12-07" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">vis-à-vis <span class="wotd-pos">preposition</span></div>
+<div class="wotd-def">Vis-à-vis is a preposition meaning “in relation to.” It can also be used to mean “as compared with.”</div>
+<div class="wotd-ex">The candidate was asked where they stood vis-à-vis plans to develop the old warehouse district into a commercial center.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/vis-vis-2026-12-08" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2015</div>
-<div class="fact-text">The JAXA space probe Akatsuki  entered into orbit around Venus to study the planet&#x27;s atmosphere, five years after its first attempt failed. <a class="fact-src" href="https://en.wikipedia.org/wiki/JAXA" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2024</div>
+<div class="fact-text">The Syrian civil war ended when Bashar al-Assad&#x27;s party, the Syrian Ba&#x27;ath Party, surrendered to the Syrian opposition. <a class="fact-src" href="https://en.wikipedia.org/wiki/Syrian_civil_war" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>

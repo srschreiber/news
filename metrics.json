@@ -1,5 +1,61 @@
 [
   {
+    "timestamp": "2026-12-08T05:50:41.673962+00:00",
+    "mode": "daily",
+    "calls": 0,
+    "web_searches": 30,
+    "tokens_by_model": {},
+    "estimated_cost_usd": 0.0,
+    "by_topic": {
+      "(discovery)": {
+        "calls": 0,
+        "web_searches": 15,
+        "tokens_by_model": {},
+        "estimated_cost_usd": 0.0
+      },
+      "(fallback)": {
+        "calls": 0,
+        "web_searches": 15,
+        "tokens_by_model": {},
+        "estimated_cost_usd": 0.0
+      }
+    },
+    "by_feed": {
+      "arXiv \u2014 Artificial Intelligence": 60,
+      "Google News \u2014 markets": 57,
+      "Phys.org": 30,
+      "Google News \u2014 World": 20,
+      "Engadget": 16,
+      "Hacker News (front page)": 15,
+      "Google News \u2014 Anthropic": 13,
+      "The Register": 10,
+      "The Verge": 10,
+      "Google News \u2014 OpenAI GPT": 8,
+      "TechCrunch": 7,
+      "Ars Technica": 6,
+      "Mongabay": 5,
+      "Google News \u2014 cybersecurity": 5,
+      "Google News \u2014 AI models": 5,
+      "BleepingComputer": 5,
+      "Google News \u2014 space": 5,
+      "Wired": 4,
+      "Space.com": 4,
+      "Dark Reading": 3,
+      "Live Science": 3,
+      "Google News \u2014 PostgreSQL": 2,
+      "STAT News": 2,
+      "The Guardian \u2014 Climate Crisis": 2,
+      "Google News \u2014 email security": 2,
+      "Inside Climate News": 1,
+      "The Record": 1,
+      "Carbon Brief": 1,
+      "Google News \u2014 phishing campaigns": 1,
+      "IEEE Spectrum": 1,
+      "Google News \u2014 science": 1,
+      "The Hacker News": 1
+    }
+  },
+  {
     "timestamp": "2026-12-07T17:42:18.349774+00:00",
     "mode": "daily",
     "calls": 0,
