@@ -1,5 +1,59 @@
 [
   {
+    "timestamp": "2026-12-09T02:57:56.069196+00:00",
+    "mode": "daily",
+    "calls": 0,
+    "web_searches": 30,
+    "tokens_by_model": {},
+    "estimated_cost_usd": 0.0,
+    "by_topic": {
+      "(discovery)": {
+        "calls": 0,
+        "web_searches": 15,
+        "tokens_by_model": {},
+        "estimated_cost_usd": 0.0
+      },
+      "(fallback)": {
+        "calls": 0,
+        "web_searches": 15,
+        "tokens_by_model": {},
+        "estimated_cost_usd": 0.0
+      }
+    },
+    "by_feed": {
+      "Google News \u2014 Anthropic": 71,
+      "Google News \u2014 markets": 69,
+      "Phys.org": 30,
+      "Engadget": 20,
+      "Google News \u2014 OpenAI GPT": 18,
+      "Google News \u2014 World": 13,
+      "TechCrunch": 11,
+      "Ars Technica": 10,
+      "The Verge": 10,
+      "Google News \u2014 space": 9,
+      "BleepingComputer": 9,
+      "Hacker News (front page)": 8,
+      "The Register": 8,
+      "Space.com": 6,
+      "Dark Reading": 5,
+      "STAT News": 5,
+      "Google News \u2014 cybersecurity": 4,
+      "Mongabay": 4,
+      "Live Science": 3,
+      "Google News \u2014 AI models": 3,
+      "The Record": 3,
+      "Google News \u2014 PostgreSQL": 3,
+      "MIT \u2014 Artificial Intelligence": 2,
+      "Google News \u2014 Python": 2,
+      "Inside Climate News": 1,
+      "Krebs on Security": 1,
+      "Google News \u2014 phishing campaigns": 1,
+      "Google Research Blog": 1,
+      "Microsoft Security Blog": 1,
+      "SecurityWeek": 1
+    }
+  },
+  {
     "timestamp": "2026-12-08T17:18:58.057945+00:00",
     "mode": "daily",
     "refresh": true,

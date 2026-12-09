@@ -1,5 +1,5 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-08. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-09. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2024</div>
-<div class="fact-text">The Syrian civil war ended when Bashar al-Assad&#x27;s party, the Syrian Ba&#x27;ath Party, surrendered to the Syrian opposition. <a class="fact-src" href="https://en.wikipedia.org/wiki/Syrian_civil_war" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2022</div>
+<div class="fact-text">Members of the European Parliament, including Vice President Eva Kaili (pictured), and their associates were arrested in connection with the Qatar corruption scandal. <a class="fact-src" href="https://en.wikipedia.org/wiki/Member_of_the_European_Parliament" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
