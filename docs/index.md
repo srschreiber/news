@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-09. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-10. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>vis-à-vis</strong></summary>
+<summary>📖 Word of the day &middot; <strong>beguile</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">vis-à-vis <span class="wotd-pos">preposition</span></div>
-<div class="wotd-def">Vis-à-vis is a preposition meaning “in relation to.” It can also be used to mean “as compared with.”</div>
-<div class="wotd-ex">The candidate was asked where they stood vis-à-vis plans to develop the old warehouse district into a commercial center.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/vis-vis-2026-12-08" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">beguile <span class="wotd-pos">verb</span></div>
+<div class="wotd-def">To beguile someone is to attract or interest them, or to trick or deceive them.</div>
+<div class="wotd-ex">He beguiled the audience with his smooth and seductive voice.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/beguile-2026-12-10" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2022</div>
-<div class="fact-text">Members of the European Parliament, including Vice President Eva Kaili (pictured), and their associates were arrested in connection with the Qatar corruption scandal. <a class="fact-src" href="https://en.wikipedia.org/wiki/Member_of_the_European_Parliament" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2021</div>
+<div class="fact-text">A tornado struck an Amazon warehouse in Edwardsville, Illinois, US, during a period of increased holiday demand, killing six sheltering workers. <a class="fact-src" href="https://en.wikipedia.org/wiki/Edwardsville_Amazon_warehouse_collapse" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
