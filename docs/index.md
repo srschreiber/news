@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-11. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-12. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>beguile</strong></summary>
+<summary>📖 Word of the day &middot; <strong>labile</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">beguile <span class="wotd-pos">verb</span></div>
-<div class="wotd-def">To beguile someone is to attract or interest them, or to trick or deceive them.</div>
-<div class="wotd-ex">He beguiled the audience with his smooth and seductive voice.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/beguile-2026-12-10" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">labile <span class="wotd-pos">adjective</span></div>
+<div class="wotd-def">Someone or something described as labile is readily open or prone to change. Labile can also be used to describe things that are readily or continually undergoing chemical, physical, or biological change or breakdown.</div>
+<div class="wotd-ex">He&#x27;s known for being somewhat labile , his moods seeming to change with the wind.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/labile-2026-12-12" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2024</div>
-<div class="fact-text">Urfan Sharif and Beinash Batool were found guilty of the murder of Sara Sharif, and were sentenced to life imprisonment. <a class="fact-src" href="https://en.wikipedia.org/wiki/Murder_of_Sara_Sharif" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2012</div>
+<div class="fact-text">North Korea made its first successful satellite launch, as Kwangmyŏngsŏng-3 Unit 2 reached orbit. <a class="fact-src" href="https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-3_Unit_2" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>

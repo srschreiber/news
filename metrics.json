@@ -1,5 +1,63 @@
 [
   {
+    "timestamp": "2026-12-12T21:09:44.743463+00:00",
+    "mode": "daily",
+    "calls": 0,
+    "web_searches": 30,
+    "tokens_by_model": {},
+    "estimated_cost_usd": 0.0,
+    "by_topic": {
+      "(discovery)": {
+        "calls": 0,
+        "web_searches": 15,
+        "tokens_by_model": {},
+        "estimated_cost_usd": 0.0
+      },
+      "(fallback)": {
+        "calls": 0,
+        "web_searches": 15,
+        "tokens_by_model": {},
+        "estimated_cost_usd": 0.0
+      }
+    },
+    "by_feed": {
+      "arXiv \u2014 Artificial Intelligence": 60,
+      "Google News \u2014 markets": 55,
+      "Google News \u2014 OpenAI GPT": 41,
+      "Phys.org": 28,
+      "Google News \u2014 World": 27,
+      "Wired": 22,
+      "Engadget": 20,
+      "Hacker News (front page)": 20,
+      "Google News \u2014 Anthropic": 13,
+      "The Verge": 10,
+      "Google News \u2014 cybersecurity": 9,
+      "TechCrunch": 8,
+      "ScienceDaily \u2014 Health": 5,
+      "ScienceDaily": 5,
+      "Live Science": 4,
+      "Space.com": 4,
+      "The Hacker News": 4,
+      "The Guardian \u2014 Climate Crisis": 4,
+      "BleepingComputer": 3,
+      "STAT News": 3,
+      "Google News \u2014 space": 3,
+      "Google News \u2014 AI models": 3,
+      "Ars Technica": 3,
+      "Inside Climate News": 2,
+      "The Guardian \u2014 Conservation": 2,
+      "Grist": 1,
+      "Google News \u2014 business email compromise": 1,
+      "ScienceDaily \u2014 Nutrition": 1,
+      "Google News \u2014 Python": 1,
+      "SecurityWeek": 1,
+      "Google News \u2014 wildlife conservation biodiversity": 1,
+      "The Register": 1,
+      "Mongabay": 1,
+      "Microsoft Security Blog": 1
+    }
+  },
+  {
     "timestamp": "2026-12-11T22:32:35.501566+00:00",
     "mode": "daily",
     "refresh": true,
