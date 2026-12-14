@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-13. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-14. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>juncture</strong></summary>
+<summary>📖 Word of the day &middot; <strong>nary a</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">juncture <span class="wotd-pos">noun</span></div>
-<div class="wotd-def">Juncture refers to an important point in a process or activity, or to a junction, that is, a place where things join.</div>
-<div class="wotd-ex">“At this juncture in the editing process,” said Philip, “it is important that all facts have been double-checked and sources verified.”</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/juncture-2026-12-13" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">nary a <span class="wotd-pos">phrase</span></div>
+<div class="wotd-def">The phrase nary a means “not a single.”</div>
+<div class="wotd-ex">We made nary a sound while setting up the surprise party in the other room.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/nary-a-2026-12-14" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2019</div>
-<div class="fact-text">Jo Swinson (pictured) steps down as Leader of the Liberal Democrats after losing her seat in the 2019 general election making her tenure the shortest in the party&#x27;s history. <a class="fact-src" href="https://en.wikipedia.org/wiki/Jo_Swinson" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2025</div>
+<div class="fact-text">Filmmakers Rob Reiner and Michele Singer Reiner are stabbed to death in their Brentwood, Los Angeles residence. <a class="fact-src" href="https://en.wikipedia.org/wiki/Rob_Reiner" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
