@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-14. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-16. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>nary a</strong></summary>
+<summary>📖 Word of the day &middot; <strong>quixotic</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">nary a <span class="wotd-pos">phrase</span></div>
-<div class="wotd-def">The phrase nary a means “not a single.”</div>
-<div class="wotd-ex">We made nary a sound while setting up the surprise party in the other room.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/nary-a-2026-12-14" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">quixotic <span class="wotd-pos">adjective</span></div>
+<div class="wotd-def">Quixotic describes people and ideas that are foolishly impractical, especially as they pursue or relate to the pursuit of ideals. A quixotic person is often known for lofty romantic ideas or extravagantly chivalrous action. Quixotic can also describe things that are unpredictable.</div>
+<div class="wotd-ex">Although they lived on opposite ends of the world, they shared quixotic dreams about the future.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/quixotic-2026-12-15" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2025</div>
-<div class="fact-text">Filmmakers Rob Reiner and Michele Singer Reiner are stabbed to death in their Brentwood, Los Angeles residence. <a class="fact-src" href="https://en.wikipedia.org/wiki/Rob_Reiner" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2014</div>
+<div class="fact-text">A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages. <a class="fact-src" href="https://en.wikipedia.org/wiki/Lindt_Cafe_siege" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
