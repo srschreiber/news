@@ -1,5 +1,53 @@
 [
   {
+    "timestamp": "2026-12-17T17:39:13.992633+00:00",
+    "mode": "daily",
+    "refresh": true,
+    "calls": 0,
+    "web_searches": 15,
+    "tokens_by_model": {},
+    "estimated_cost_usd": 0.0,
+    "by_topic": {
+      "(discovery)": {
+        "calls": 0,
+        "web_searches": 15,
+        "tokens_by_model": {},
+        "estimated_cost_usd": 0.0
+      }
+    },
+    "by_feed": {
+      "Google News \u2014 markets": 75,
+      "Phys.org": 30,
+      "Google News \u2014 Anthropic": 25,
+      "Google News \u2014 World": 21,
+      "Hacker News (front page)": 19,
+      "Google News \u2014 cybersecurity": 14,
+      "TechCrunch": 11,
+      "Engadget": 11,
+      "The Verge": 10,
+      "The Register": 9,
+      "BleepingComputer": 7,
+      "Google News \u2014 space": 7,
+      "The Hacker News": 7,
+      "Ars Technica": 6,
+      "STAT News": 6,
+      "ScienceDaily": 6,
+      "Live Science": 5,
+      "The Record": 5,
+      "Space.com": 3,
+      "Mongabay": 3,
+      "Wired": 3,
+      "Google News \u2014 AI models": 3,
+      "ScienceDaily \u2014 Health": 3,
+      "SecurityWeek": 2,
+      "The Guardian \u2014 Conservation": 1,
+      "Inside Climate News": 1,
+      "ScienceDaily \u2014 Nutrition": 1,
+      "Schneier on Security": 1,
+      "Google News \u2014 phishing campaigns": 1
+    }
+  },
+  {
     "timestamp": "2026-12-17T11:59:16.591708+00:00",
     "mode": "daily",
     "calls": 0,
