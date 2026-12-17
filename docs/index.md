@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-16. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-17. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>quixotic</strong></summary>
+<summary>📖 Word of the day &middot; <strong>telegenic</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">quixotic <span class="wotd-pos">adjective</span></div>
-<div class="wotd-def">Quixotic describes people and ideas that are foolishly impractical, especially as they pursue or relate to the pursuit of ideals. A quixotic person is often known for lofty romantic ideas or extravagantly chivalrous action. Quixotic can also describe things that are unpredictable.</div>
-<div class="wotd-ex">Although they lived on opposite ends of the world, they shared quixotic dreams about the future.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/quixotic-2026-12-15" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">telegenic <span class="wotd-pos">adjective</span></div>
+<div class="wotd-def">Someone or something described as telegenic is well-suited to the medium of television. Telegenic is often used to describe people whose appearance or manners are particularly attractive to television viewers.</div>
+<div class="wotd-ex">Her favorite actor is so telegenic that he can make a bad series enjoyable.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/telegenic-2026-12-17" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2014</div>
-<div class="fact-text">A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages. <a class="fact-src" href="https://en.wikipedia.org/wiki/Lindt_Cafe_siege" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2021</div>
+<div class="fact-text">a psychiatric clinic was deliberately set on fire in Osaka, Japan killing 26 people. <a class="fact-src" href="https://en.wikipedia.org/wiki/2021_Osaka_building_fire" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
