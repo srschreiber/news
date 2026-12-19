@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-18. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-19. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>weasel word</strong></summary>
+<summary>📖 Word of the day &middot; <strong>contiguous</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">weasel word <span class="wotd-pos">noun</span></div>
-<div class="wotd-def">Weasel word is a disapproving term for a word that is used to avoid being clear or direct.</div>
-<div class="wotd-ex">&quot;Reorganization&quot; is just a weasel word that the company is using to say that jobs are being eliminated.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/weasel-word-2026-12-18" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">contiguous <span class="wotd-pos">adjective</span></div>
+<div class="wotd-def">Contiguous is a formal word used to describe things that touch each other or are immediately next to each other in time or sequence.</div>
+<div class="wotd-ex">Studying abroad in France made it much cheaper for us to travel to contiguous countries.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/contiguous-2026-12-19" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2023</div>
-<div class="fact-text">A series of mass protests began in Belgrade, Serbia, alleging electoral irregularities in the Serbian parliament and Belgrade city assembly elections. <a class="fact-src" href="https://en.wikipedia.org/wiki/2023_Serbian_election_protests" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2016</div>
+<div class="fact-text">Andrei Karlov, Russia&#x27;s ambassador to Turkey, was assassinated at an art gallery in Ankara. <a class="fact-src" href="https://en.wikipedia.org/wiki/Andrei_Karlov" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
