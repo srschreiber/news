@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-19. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-20. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>contiguous</strong></summary>
+<summary>📖 Word of the day &middot; <strong>repartee</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">contiguous <span class="wotd-pos">adjective</span></div>
-<div class="wotd-def">Contiguous is a formal word used to describe things that touch each other or are immediately next to each other in time or sequence.</div>
-<div class="wotd-ex">Studying abroad in France made it much cheaper for us to travel to contiguous countries.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/contiguous-2026-12-19" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">repartee <span class="wotd-pos">noun</span></div>
+<div class="wotd-def">Repartee can refer to either a conversation in which clever statements and replies are made quickly or a single quick and witty reply. It can also refer to one’s cleverness and wit in conversation, as in “an aunt widely known for her repartee at family gatherings.”</div>
+<div class="wotd-ex">The twins’ repartee at the back of the class always cracked up their classmates, though their teacher was rarely amused.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/repartee-2026-12-20" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2016</div>
-<div class="fact-text">Andrei Karlov, Russia&#x27;s ambassador to Turkey, was assassinated at an art gallery in Ankara. <a class="fact-src" href="https://en.wikipedia.org/wiki/Andrei_Karlov" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2007</div>
+<div class="fact-text">Pablo Picasso&#x27;s Portrait of Suzanne Bloch was stolen from the São Paulo Museum of Art before being recovered about three weeks later. <a class="fact-src" href="https://en.wikipedia.org/wiki/Pablo_Picasso" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
