@@ -1,5 +1,67 @@
 [
   {
+    "timestamp": "2026-12-22T13:03:50.107746+00:00",
+    "mode": "daily",
+    "calls": 0,
+    "web_searches": 30,
+    "tokens_by_model": {},
+    "estimated_cost_usd": 0.0,
+    "by_topic": {
+      "(discovery)": {
+        "calls": 0,
+        "web_searches": 15,
+        "tokens_by_model": {},
+        "estimated_cost_usd": 0.0
+      },
+      "(fallback)": {
+        "calls": 0,
+        "web_searches": 15,
+        "tokens_by_model": {},
+        "estimated_cost_usd": 0.0
+      }
+    },
+    "by_feed": {
+      "Google News \u2014 markets": 78,
+      "arXiv \u2014 Computation and Language": 60,
+      "arXiv \u2014 Artificial Intelligence": 60,
+      "arXiv \u2014 Machine Learning": 60,
+      "arXiv \u2014 Computer Vision": 60,
+      "arXiv \u2014 Robotics": 60,
+      "arXiv \u2014 Cryptography and Security": 60,
+      "Google News \u2014 Anthropic": 49,
+      "Phys.org": 30,
+      "Hacker News (front page)": 20,
+      "Google News \u2014 World": 15,
+      "Google News \u2014 AI models": 13,
+      "Engadget": 11,
+      "Google News \u2014 space": 10,
+      "Wired": 9,
+      "STAT News": 9,
+      "Google News \u2014 cybersecurity": 7,
+      "The Hacker News": 7,
+      "SecurityWeek": 6,
+      "The Verge": 5,
+      "BleepingComputer": 5,
+      "Live Science": 4,
+      "Grist": 4,
+      "Mongabay": 4,
+      "Google News \u2014 phishing campaigns": 4,
+      "Space.com": 3,
+      "Google News \u2014 PostgreSQL": 3,
+      "Inside Climate News": 3,
+      "The Record": 2,
+      "The Guardian \u2014 Conservation": 2,
+      "Ars Technica": 2,
+      "MIT \u2014 Artificial Intelligence": 1,
+      "Google News \u2014 email security": 1,
+      "The Guardian \u2014 Climate Crisis": 1,
+      "Yale Environment 360": 1,
+      "Microsoft Security Blog": 1,
+      "Krebs on Security": 1,
+      "TechCrunch": 1
+    }
+  },
+  {
     "timestamp": "2026-12-21T21:52:54.279203+00:00",
     "mode": "daily",
     "refresh": true,

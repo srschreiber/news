@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-21. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-22. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>propitiate</strong></summary>
+<summary>📖 Word of the day &middot; <strong>harbinger</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">propitiate <span class="wotd-pos">verb</span></div>
-<div class="wotd-def">To propitiate someone (usually, though not always, a deity or higher power) is to gain or regain their favor or goodwill, or in other words, to appease them by doing or saying something desired.</div>
-<div class="wotd-ex">Fans of the team wondered how to propitiate the football gods after yet another heartbreaking defeat.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/propitiate-2026-12-21" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">harbinger <span class="wotd-pos">noun</span></div>
+<div class="wotd-def">A harbinger is something that foreshadows, or gives an early indication of, something that will happen in the future.</div>
+<div class="wotd-ex">The perfect end-of-year weather felt like a harbinger of great things to come in the new year.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/harbinger-2026-12-22" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -22,7 +22,7 @@ hide:
 
 <div class="fact" id="on-this-day">
 <div class="fact-label">📅 On this day &middot; 2018</div>
-<div class="fact-text">Operatives of the British Special Boat Service boarded the container ship Grande Tema in the Thames Estuary to detain four stowaways who had threatened the crew. <a class="fact-src" href="https://en.wikipedia.org/wiki/Special_Boat_Service" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-text">A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia. <a class="fact-src" href="https://en.wikipedia.org/wiki/2018_Sunda_Strait_tsunami" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
