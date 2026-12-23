@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-22. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-23. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>harbinger</strong></summary>
+<summary>📖 Word of the day &middot; <strong>possum</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">harbinger <span class="wotd-pos">noun</span></div>
-<div class="wotd-def">A harbinger is something that foreshadows, or gives an early indication of, something that will happen in the future.</div>
-<div class="wotd-ex">The perfect end-of-year weather felt like a harbinger of great things to come in the new year.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/harbinger-2026-12-22" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">possum <span class="wotd-pos">noun</span></div>
+<div class="wotd-def">Both possum and correctly refer to a common omnivorous largely nocturnal marsupial of North and Central America typically with a white face and grayish body. In common use, possum is the usual term; in technical or scientific contexts opossum is preferred. Opossum can be pronounced with its first syllable either voiced or silent. Possum and opossum are also used for similar marsupials in Australia and New Guinea.</div>
+<div class="wotd-ex">When threatened, some possums famously feign death by curling up and remaining motionless and unresponsive, hence the expression “” meaning “to pretend to be asleep or dead.”</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/possum-2026-12-23" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2018</div>
-<div class="fact-text">A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia. <a class="fact-src" href="https://en.wikipedia.org/wiki/2018_Sunda_Strait_tsunami" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2008</div>
+<div class="fact-text">The Guinean military engineered a coup d&#x27;état, announcing that it planned to rule the country for two years prior to a new presidential election. <a class="fact-src" href="https://en.wikipedia.org/wiki/Republic_of_Guinea_Armed_Forces" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
