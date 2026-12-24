@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-23. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-24. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>possum</strong></summary>
+<summary>📖 Word of the day &middot; <strong>advent</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">possum <span class="wotd-pos">noun</span></div>
-<div class="wotd-def">Both possum and correctly refer to a common omnivorous largely nocturnal marsupial of North and Central America typically with a white face and grayish body. In common use, possum is the usual term; in technical or scientific contexts opossum is preferred. Opossum can be pronounced with its first syllable either voiced or silent. Possum and opossum are also used for similar marsupials in Australia and New Guinea.</div>
-<div class="wotd-ex">When threatened, some possums famously feign death by curling up and remaining motionless and unresponsive, hence the expression “” meaning “to pretend to be asleep or dead.”</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/possum-2026-12-23" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">advent <span class="wotd-pos">noun</span></div>
+<div class="wotd-def">When uncapitalized, advent refers to the time when something begins or arrives, or the first appearance of something. When capitalized, Advent refers to the period beginning four Sundays before Christmas and observed by some Christians as a season of prayer and fasting.</div>
+<div class="wotd-ex">The presentation focused on the advent of the smartphone, exploring how the new technology revolutionized the way we access information and stay connected.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/advent-2026-12-24" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2008</div>
-<div class="fact-text">The Guinean military engineered a coup d&#x27;état, announcing that it planned to rule the country for two years prior to a new presidential election. <a class="fact-src" href="https://en.wikipedia.org/wiki/Republic_of_Guinea_Armed_Forces" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2021</div>
+<div class="fact-text">Burmese military forces killed at least 40 civilians during the Mo So massacre in Kayah State, Myanmar. <a class="fact-src" href="https://en.wikipedia.org/wiki/Tatmadaw" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
