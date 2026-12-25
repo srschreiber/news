@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2026-12-25T23:36:35.947829+00:00",
+    "mode": "daily",
+    "refresh": true,
+    "calls": 0,
+    "web_searches": 15,
+    "tokens_by_model": {},
+    "estimated_cost_usd": 0.0,
+    "by_topic": {
+      "(discovery)": {
+        "calls": 0,
+        "web_searches": 15,
+        "tokens_by_model": {},
+        "estimated_cost_usd": 0.0
+      }
+    },
+    "by_feed": {
+      "Google News \u2014 markets": 32,
+      "Google News \u2014 World": 17,
+      "Hacker News (front page)": 13,
+      "Google News \u2014 Anthropic": 3,
+      "Google News \u2014 OpenAI GPT": 2,
+      "TechCrunch": 1,
+      "The Hacker News": 1,
+      "Schneier on Security": 1,
+      "Engadget": 1,
+      "Phys.org": 1,
+      "Google News \u2014 space": 1
+    }
+  },
+  {
     "timestamp": "2026-12-25T19:29:26.890574+00:00",
     "mode": "daily",
     "refresh": true,
