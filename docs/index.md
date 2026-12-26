@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-25. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-26. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>genial</strong></summary>
+<summary>📖 Word of the day &middot; <strong>corollary</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">genial <span class="wotd-pos">adjective</span></div>
-<div class="wotd-def">Someone or something described as genial is cheerful and pleasant.</div>
-<div class="wotd-ex">Their genial disposition was infectious even on a bad day.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">corollary <span class="wotd-pos">noun</span></div>
+<div class="wotd-def">Corollary is a formal word that usually refers to something that naturally follows or results from another thing. It can also be applied to a thing that incidentally or naturally accompanies or parallels something else. In logic, corollary refers to a proposition inferred immediately from a proved proposition.</div>
+<div class="wotd-ex">Two corollaries of investment in parks and other green spaces are cleaner air and lower temperatures in neighboring communities.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/corollary-2026-12-26" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2024</div>
-<div class="fact-text">After the loss of aircraft systems, Azerbaijan Airlines Flight 8243 crashed near Aktau International Airport while attempting to perform an emergency landing after being hit by a Russian defense missile. <a class="fact-src" href="https://en.wikipedia.org/wiki/Aircraft_systems" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2025</div>
+<div class="fact-text">Israel recognises Somaliland as an independent state, becoming the first country to do so. <a class="fact-src" href="https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
