@@ -1,5 +1,41 @@
 [
   {
+    "timestamp": "2026-12-26T18:30:18.430046+00:00",
+    "mode": "daily",
+    "refresh": true,
+    "calls": 0,
+    "web_searches": 15,
+    "tokens_by_model": {},
+    "estimated_cost_usd": 0.0,
+    "by_topic": {
+      "(discovery)": {
+        "calls": 0,
+        "web_searches": 15,
+        "tokens_by_model": {},
+        "estimated_cost_usd": 0.0
+      }
+    },
+    "by_feed": {
+      "Google News \u2014 markets": 56,
+      "Google News \u2014 World": 30,
+      "Engadget": 20,
+      "Hacker News (front page)": 16,
+      "Google News \u2014 Anthropic": 12,
+      "ScienceDaily": 6,
+      "Live Science": 5,
+      "Google News \u2014 AI models": 4,
+      "Google News \u2014 OpenAI GPT": 4,
+      "TechCrunch": 3,
+      "Phys.org": 3,
+      "BleepingComputer": 3,
+      "ScienceDaily \u2014 Health": 3,
+      "Space.com": 2,
+      "The Guardian \u2014 Climate Crisis": 1,
+      "The Verge": 1,
+      "Wired": 1
+    }
+  },
+  {
     "timestamp": "2026-12-26T12:00:28.036332+00:00",
     "mode": "daily",
     "calls": 0,
