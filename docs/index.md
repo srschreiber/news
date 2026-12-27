@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-26. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-27. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>corollary</strong></summary>
+<summary>📖 Word of the day &middot; <strong>enhance</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">corollary <span class="wotd-pos">noun</span></div>
-<div class="wotd-def">Corollary is a formal word that usually refers to something that naturally follows or results from another thing. It can also be applied to a thing that incidentally or naturally accompanies or parallels something else. In logic, corollary refers to a proposition inferred immediately from a proved proposition.</div>
-<div class="wotd-ex">Two corollaries of investment in parks and other green spaces are cleaner air and lower temperatures in neighboring communities.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/corollary-2026-12-26" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">enhance <span class="wotd-pos">verb</span></div>
+<div class="wotd-def">To enhance something is to increase or improve it.</div>
+<div class="wotd-ex">You can enhance the flavor of the dish by using fresh herbs.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/enhance-2026-12-27" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2025</div>
-<div class="fact-text">Israel recognises Somaliland as an independent state, becoming the first country to do so. <a class="fact-src" href="https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2024</div>
+<div class="fact-text">Acting president and prime minister of South Korea Han Duck-soo was impeached by the National Assembly. <a class="fact-src" href="https://en.wikipedia.org/wiki/President_of_South_Korea" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
