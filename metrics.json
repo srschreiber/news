@@ -1,5 +1,52 @@
 [
   {
+    "timestamp": "2026-12-29T00:20:11.077113+00:00",
+    "mode": "daily",
+    "calls": 0,
+    "web_searches": 30,
+    "tokens_by_model": {},
+    "estimated_cost_usd": 0.0,
+    "by_topic": {
+      "(discovery)": {
+        "calls": 0,
+        "web_searches": 15,
+        "tokens_by_model": {},
+        "estimated_cost_usd": 0.0
+      },
+      "(fallback)": {
+        "calls": 0,
+        "web_searches": 15,
+        "tokens_by_model": {},
+        "estimated_cost_usd": 0.0
+      }
+    },
+    "by_feed": {
+      "Google News \u2014 markets": 73,
+      "Google News \u2014 Anthropic": 42,
+      "Phys.org": 30,
+      "Hacker News (front page)": 20,
+      "Google News \u2014 World": 16,
+      "Google News \u2014 OpenAI GPT": 15,
+      "Engadget": 12,
+      "TechCrunch": 8,
+      "BleepingComputer": 5,
+      "Google News \u2014 space": 5,
+      "The Hacker News": 5,
+      "Ars Technica": 4,
+      "The Record": 4,
+      "Google News \u2014 cybersecurity": 4,
+      "Live Science": 3,
+      "The Verge": 3,
+      "Wired": 2,
+      "ScienceDaily \u2014 Health": 2,
+      "ScienceDaily \u2014 Fitness": 2,
+      "Google News \u2014 phishing campaigns": 1,
+      "ScienceDaily": 1,
+      "Mongabay": 1,
+      "IEEE Spectrum": 1
+    }
+  },
+  {
     "timestamp": "2026-12-28T14:57:32.545342+00:00",
     "mode": "daily",
     "calls": 0,

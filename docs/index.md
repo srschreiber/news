@@ -1,5 +1,5 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-28. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-29. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2018</div>
-<div class="fact-text">Netflix released Black Mirror: Bandersnatch, its first interactive content for adults. <a class="fact-src" href="https://en.wikipedia.org/wiki/Netflix" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2024</div>
+<div class="fact-text">Jeju Air Flight 2216 crashed at Muan International Airport while attempting to perform a belly-landing after losing engine thrust to a flock of Baikal teal. <a class="fact-src" href="https://en.wikipedia.org/wiki/Jeju_Air_Flight_2216" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
