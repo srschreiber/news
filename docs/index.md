@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-29. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-30. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>umbra</strong></summary>
+<summary>📖 Word of the day &middot; <strong>babel</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">umbra <span class="wotd-pos">noun</span></div>
-<div class="wotd-def">Umbra is used to refer to a conical shadow that excludes light from a given source or more specifically, the conical part of the shadow of a celestial body excluding all light from the primary source. Umbra can also refer to a shaded area.</div>
-<div class="wotd-ex">During a solar eclipse observers located within the umbra experience a complete blocking of the sun by the moon.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/umbra-2026-12-28" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">babel <span class="wotd-pos">noun</span></div>
+<div class="wotd-def">The word babel (sometimes capitalized Babel ) refers to a confused mixture of sounds or voices.</div>
+<div class="wotd-ex">The sound of morning in the city is often a babel of truck engines, birdsong, sirens, barking dogs, and street conversation.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/babel-2026-12-30" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2024</div>
-<div class="fact-text">Jeju Air Flight 2216 crashed at Muan International Airport while attempting to perform a belly-landing after losing engine thrust to a flock of Baikal teal. <a class="fact-src" href="https://en.wikipedia.org/wiki/Jeju_Air_Flight_2216" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2013</div>
+<div class="fact-text">Supporters of Congolese religious leader Paul-Joseph Mukungubila carried out a series of attacks on television studios, the airport and a military base in Kinshasa. <a class="fact-src" href="https://en.wikipedia.org/wiki/Paul-Joseph_Mukungubila" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
