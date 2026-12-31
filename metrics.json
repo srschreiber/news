@@ -1,5 +1,64 @@
 [
   {
+    "timestamp": "2026-12-31T13:34:50.196264+00:00",
+    "mode": "daily",
+    "calls": 0,
+    "web_searches": 30,
+    "tokens_by_model": {},
+    "estimated_cost_usd": 0.0,
+    "by_topic": {
+      "(discovery)": {
+        "calls": 0,
+        "web_searches": 15,
+        "tokens_by_model": {},
+        "estimated_cost_usd": 0.0
+      },
+      "(fallback)": {
+        "calls": 0,
+        "web_searches": 15,
+        "tokens_by_model": {},
+        "estimated_cost_usd": 0.0
+      }
+    },
+    "by_feed": {
+      "Google News \u2014 markets": 87,
+      "arXiv \u2014 Computation and Language": 60,
+      "arXiv \u2014 Artificial Intelligence": 60,
+      "arXiv \u2014 Machine Learning": 60,
+      "arXiv \u2014 Computer Vision": 60,
+      "arXiv \u2014 Robotics": 60,
+      "arXiv \u2014 Cryptography and Security": 60,
+      "Google News \u2014 World": 26,
+      "Google News \u2014 Anthropic": 23,
+      "Mongabay": 14,
+      "Hacker News (front page)": 14,
+      "Wired": 10,
+      "Google News \u2014 OpenAI GPT": 8,
+      "Engadget": 7,
+      "Google News \u2014 cybersecurity": 7,
+      "The Hacker News": 7,
+      "The Record": 4,
+      "The Verge": 4,
+      "The Register": 4,
+      "SecurityWeek": 4,
+      "STAT News": 4,
+      "Phys.org": 3,
+      "Ars Technica": 3,
+      "Live Science": 3,
+      "Google News \u2014 phishing campaigns": 3,
+      "Space.com": 2,
+      "The Guardian \u2014 Conservation": 2,
+      "Google News \u2014 medical research": 2,
+      "BleepingComputer": 2,
+      "The Guardian \u2014 Climate Crisis": 1,
+      "Inside Climate News": 1,
+      "Google News \u2014 AI models": 1,
+      "Google News \u2014 space": 1,
+      "Google News \u2014 business email compromise": 1,
+      "Microsoft Security Blog": 1
+    }
+  },
+  {
     "timestamp": "2026-12-30T20:28:34.232294+00:00",
     "mode": "daily",
     "refresh": true,

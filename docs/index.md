@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-30. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-31. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>babel</strong></summary>
+<summary>📖 Word of the day &middot; <strong>auspicious</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">babel <span class="wotd-pos">noun</span></div>
-<div class="wotd-def">The word babel (sometimes capitalized Babel ) refers to a confused mixture of sounds or voices.</div>
-<div class="wotd-ex">The sound of morning in the city is often a babel of truck engines, birdsong, sirens, barking dogs, and street conversation.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/babel-2026-12-30" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">auspicious <span class="wotd-pos">adjective</span></div>
+<div class="wotd-def">Something described as auspicious is full of promise, showing or suggesting that future success or good results are likely. Auspicious can also mean “attended by good fortune.”</div>
+<div class="wotd-ex">The young musician’s auspicious debut album reveals her songwriting as already more accomplished than that of artists twice her age and stature.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/auspicious-2026-12-31" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2013</div>
-<div class="fact-text">Supporters of Congolese religious leader Paul-Joseph Mukungubila carried out a series of attacks on television studios, the airport and a military base in Kinshasa. <a class="fact-src" href="https://en.wikipedia.org/wiki/Paul-Joseph_Mukungubila" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2006</div>
+<div class="fact-text">War in Somalia: Transitional Federal Government forces attacked the last stronghold of the Islamic Courts Union in the town of Jilib. <a class="fact-src" href="https://en.wikipedia.org/wiki/War_in_Somalia_(2006%E2%80%932009)" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
