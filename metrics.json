@@ -1,5 +1,47 @@
 [
   {
+    "timestamp": "2027-01-01T21:52:08.803126+00:00",
+    "mode": "daily",
+    "refresh": true,
+    "calls": 0,
+    "web_searches": 15,
+    "tokens_by_model": {},
+    "estimated_cost_usd": 0.0,
+    "by_topic": {
+      "(discovery)": {
+        "calls": 0,
+        "web_searches": 15,
+        "tokens_by_model": {},
+        "estimated_cost_usd": 0.0
+      }
+    },
+    "by_feed": {
+      "Google News \u2014 markets": 62,
+      "Science Advances": 60,
+      "Google News \u2014 World": 30,
+      "Hacker News (front page)": 20,
+      "Google News \u2014 Anthropic": 19,
+      "Google News \u2014 OpenAI GPT": 8,
+      "The Verge": 4,
+      "Ars Technica": 4,
+      "Phys.org": 4,
+      "Live Science": 4,
+      "Space.com": 4,
+      "Google News \u2014 cybersecurity": 3,
+      "Google News \u2014 space": 3,
+      "ScienceDaily \u2014 Health": 3,
+      "ScienceDaily": 3,
+      "Google News \u2014 AI models": 2,
+      "TechCrunch": 2,
+      "Google News \u2014 PostgreSQL": 1,
+      "Engadget": 1,
+      "The Register": 1,
+      "ScienceDaily \u2014 Fitness": 1,
+      "ScienceDaily \u2014 Nutrition": 1,
+      "Google News \u2014 phishing campaigns": 1
+    }
+  },
+  {
     "timestamp": "2027-01-01T14:02:42.880677+00:00",
     "mode": "daily",
     "calls": 0,
