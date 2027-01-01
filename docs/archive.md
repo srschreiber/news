@@ -2,6 +2,28 @@
 
 Full history of daily briefings, grouped by month. Use the [keyword search](search.md) to filter by term, date, or topic.
 
+## 2027-01
+
+- **ai:** [2027-01-01 (0 events)](news/ai/2027-01-01.md)
+- **anthropic:** [2027-01-01 (0 events)](news/anthropic/2027-01-01.md)
+- **climate-change:** [2027-01-01 (0 events)](news/climate-change/2027-01-01.md)
+- **climate-resilience:** [2027-01-01 (0 events)](news/climate-resilience/2027-01-01.md)
+- **conservation:** [2027-01-01 (0 events)](news/conservation/2027-01-01.md)
+- **diet-exercise:** [2027-01-01 (0 events)](news/diet-exercise/2027-01-01.md)
+- **email-security:** [2027-01-01 (0 events)](news/email-security/2027-01-01.md)
+- **golang:** [2027-01-01 (0 events)](news/golang/2027-01-01.md)
+- **gpt:** [2027-01-01 (0 events)](news/gpt/2027-01-01.md)
+- **health:** [2027-01-01 (0 events)](news/health/2027-01-01.md)
+- **markets:** [2027-01-01 (0 events)](news/markets/2027-01-01.md)
+- **postgres:** [2027-01-01 (0 events)](news/postgres/2027-01-01.md)
+- **python:** [2027-01-01 (0 events)](news/python/2027-01-01.md)
+- **science:** [2027-01-01 (0 events)](news/science/2027-01-01.md)
+- **security:** [2027-01-01 (0 events)](news/security/2027-01-01.md)
+- **space:** [2027-01-01 (0 events)](news/space/2027-01-01.md)
+- **tech:** [2027-01-01 (0 events)](news/tech/2027-01-01.md)
+- **tech-research:** [2027-01-01 (0 events)](news/tech-research/2027-01-01.md)
+- **world:** [2027-01-01 (0 events)](news/world/2027-01-01.md)
+
 ## 2026-12
 
 - **ai:** [2026-12-31 (0 events)](news/ai/2026-12-31.md) · [2026-12-30 (0 events)](news/ai/2026-12-30.md) · [2026-12-29 (0 events)](news/ai/2026-12-29.md) · [2026-12-28 (0 events)](news/ai/2026-12-28.md) · [2026-12-27 (0 events)](news/ai/2026-12-27.md) · [2026-12-26 (0 events)](news/ai/2026-12-26.md) · [2026-12-25 (0 events)](news/ai/2026-12-25.md) · [2026-12-24 (0 events)](news/ai/2026-12-24.md) · [2026-12-23 (0 events)](news/ai/2026-12-23.md) · [2026-12-22 (0 events)](news/ai/2026-12-22.md) · [2026-12-21 (0 events)](news/ai/2026-12-21.md) · [2026-12-20 (0 events)](news/ai/2026-12-20.md) · [2026-12-19 (0 events)](news/ai/2026-12-19.md) · [2026-12-18 (0 events)](news/ai/2026-12-18.md) · [2026-12-17 (0 events)](news/ai/2026-12-17.md) · [2026-12-16 (0 events)](news/ai/2026-12-16.md) · [2026-12-14 (0 events)](news/ai/2026-12-14.md) · [2026-12-13 (0 events)](news/ai/2026-12-13.md) · [2026-12-12 (0 events)](news/ai/2026-12-12.md) · [2026-12-11 (0 events)](news/ai/2026-12-11.md) · [2026-12-10 (0 events)](news/ai/2026-12-10.md) · [2026-12-09 (0 events)](news/ai/2026-12-09.md) · [2026-12-08 (0 events)](news/ai/2026-12-08.md) · [2026-12-07 (0 events)](news/ai/2026-12-07.md) · [2026-12-06 (0 events)](news/ai/2026-12-06.md) · [2026-12-05 (0 events)](news/ai/2026-12-05.md) · [2026-12-04 (0 events)](news/ai/2026-12-04.md) · [2026-12-03 (0 events)](news/ai/2026-12-03.md) · [2026-12-02 (0 events)](news/ai/2026-12-02.md) · [2026-12-01 (0 events)](news/ai/2026-12-01.md)

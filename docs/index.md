@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2026-12-31. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2027-01-01. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>auspicious</strong></summary>
+<summary>📖 Word of the day &middot; <strong>redux</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">auspicious <span class="wotd-pos">adjective</span></div>
-<div class="wotd-def">Something described as auspicious is full of promise, showing or suggesting that future success or good results are likely. Auspicious can also mean “attended by good fortune.”</div>
-<div class="wotd-ex">The young musician’s auspicious debut album reveals her songwriting as already more accomplished than that of artists twice her age and stature.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/auspicious-2026-12-31" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">redux <span class="wotd-pos">adjective</span></div>
+<div class="wotd-def">Redux is an adjective that means &quot;brought back,&quot; and it is usually used to describe an event or situation that closely resembles something from the past. Redux is always used postpositively, that is, after the word or phrase it describes.</div>
+<div class="wotd-ex">Following a spell of unseasonably warm weather in late December, early January felt like winter redux as the region experienced a series of frigid, snowy days.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/redux-2027-01-01" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2006</div>
-<div class="fact-text">War in Somalia: Transitional Federal Government forces attacked the last stronghold of the Islamic Courts Union in the town of Jilib. <a class="fact-src" href="https://en.wikipedia.org/wiki/War_in_Somalia_(2006%E2%80%932009)" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2019</div>
+<div class="fact-text">The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft. <a class="fact-src" href="https://en.wikipedia.org/wiki/NASA" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
