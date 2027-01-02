@@ -1,18 +1,18 @@
 ---
-description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2027-01-01. Top stories clustered and summarized from trusted sources."
+description: "Sam's News: daily briefings on AI, Anthropic, Climate Change, Climate & Ecological Resilience, Conservation, Diet & Exercise and more — updated 2027-01-02. Top stories clustered and summarized from trusted sources."
 hide:
   - toc
 ---
 
 <details class="daily-panel" open>
-<summary>📖 Word of the day &middot; <strong>redux</strong></summary>
+<summary>📖 Word of the day &middot; <strong>polymath</strong></summary>
 
 <div class="wotd" id="wotd">
 <div class="wotd-label">📖 Word of the day</div>
-<div class="wotd-word">redux <span class="wotd-pos">adjective</span></div>
-<div class="wotd-def">Redux is an adjective that means &quot;brought back,&quot; and it is usually used to describe an event or situation that closely resembles something from the past. Redux is always used postpositively, that is, after the word or phrase it describes.</div>
-<div class="wotd-ex">Following a spell of unseasonably warm weather in late December, early January felt like winter redux as the region experienced a series of frigid, snowy days.</div>
-<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/redux-2027-01-01" target="_blank" rel="noopener">Merriam-Webster</a>
+<div class="wotd-word">polymath <span class="wotd-pos">noun</span></div>
+<div class="wotd-def">A polymath is a person of encyclopedic learning, or in other words someone who knows a lot about many different things.</div>
+<div class="wotd-ex">Having a polymath on our trivia team helps us keep our winning streak.</div>
+<a class="wotd-src" href="https://www.merriam-webster.com/word-of-the-day/polymath-2027-01-02" target="_blank" rel="noopener">Merriam-Webster</a>
 </div>
 
 </details>
@@ -21,8 +21,8 @@ hide:
 <summary>📅 On this day</summary>
 
 <div class="fact" id="on-this-day">
-<div class="fact-label">📅 On this day &middot; 2019</div>
-<div class="fact-text">The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft. <a class="fact-src" href="https://en.wikipedia.org/wiki/NASA" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
+<div class="fact-label">📅 On this day &middot; 2022</div>
+<div class="fact-text">Protests and civil unrest broke out in Kazakhstan over the surging price of liquefied petroleum gas, leading to 238 deaths and thousands of injuries across the country in the ensuing days. <a class="fact-src" href="https://en.wikipedia.org/wiki/2022_Kazakh_unrest" target="_blank" rel="noopener">Wikipedia&nbsp;&rarr;</a></div>
 </div>
 
 </details>
